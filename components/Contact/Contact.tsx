@@ -26,7 +26,7 @@ export default function Contact() {
       <div className={`container ${styles.contactContainer}`}>
         <div className={styles.header}>
           <h2 className={styles.heading}>
-            <span className={styles.slash}>//</span> {contact.heading}
+            <span className={styles.slash}>{"//"}</span> {contact.heading}
           </h2>
           <p className={styles.description}>{contact.description}</p>
         </div>

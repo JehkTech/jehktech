@@ -9,7 +9,7 @@ export default function Hero() {
       <div className={`container ${styles.heroContainer}`}>
         <div className={styles.content}>
           <h1 className={styles.title}>
-            <span className={styles.greeting}>Hello, I'm</span>
+            <span className={styles.greeting}>Hello, I&apos;m</span>
             <br />
             {hero.title}
           </h1>

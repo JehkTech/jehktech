@@ -8,7 +8,7 @@ export default function About() {
     <section id="about" className={`section ${styles.aboutSection}`}>
       <div className="container">
         <h2 className={styles.heading}>
-          <span className={styles.slash}>//</span> {about.heading}
+          <span className={styles.slash}>{"//"}</span> {about.heading}
         </h2>
         
         <div className={styles.contentWrapper}>
